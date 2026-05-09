@@ -1,6 +1,7 @@
 # 🧹 CleanSweep - Ruby File Organizer
 
-A simple, efficient Ruby script that automatically organizes messy directories by moving files into categorized subfolders based on their extensions.
+A simple, efficient Ruby script that automatically organizes messy directories by moving files into categorized subfolders based on their extensions.It was good to do this repository 
+
 
 ## 🚀 How It Works
 The script scans a target directory and identifies file types. It then creates and moves files into the following folders:
